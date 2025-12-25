@@ -1,0 +1,7 @@
+.bg_play {
+    background-color: color-mix(in oklab, var(--bg-play) 60%, transparent);
+}
+
+.bg_play:hover {
+    background-color: color-mix(in oklab, var(--bg-play) 80%, transparent);
+}
